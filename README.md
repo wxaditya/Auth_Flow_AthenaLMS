@@ -1,3 +1,6 @@
+# Details
+Submitted By : Aditya nayak
+
 # Authentication & Profile Application
 
 A complete authentication flow with registration, login, and profile management using HTML, CSS, and JavaScript. Integrated with the MegaKart e-commerce API.
